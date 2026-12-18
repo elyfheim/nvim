@@ -13,6 +13,7 @@ local parsers = {
 	"go",
 	"javascript",
 	"toml",
+	"vue",
 }
 local treesitter = require("nvim-treesitter")
 treesitter.install(parsers)

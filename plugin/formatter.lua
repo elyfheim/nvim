@@ -4,7 +4,9 @@ require("conform").setup({
 		lua = { "stylua" },
 		html = { "prettierd" },
 		css = { "prettierd" },
+		scss = { "prettierd" },
 		vue = { "prettierd" },
+		yaml = {"prettierd"},
 	},
 	format_on_save = {
 		timeout_ms = 500,
